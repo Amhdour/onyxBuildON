@@ -130,7 +130,7 @@ backend = [
     "mistune==3.2.1",
     "sendgrid==6.12.5",
     "exa_py==1.15.4",
-    "braintrust==0.3.9",
+    "braintrust==0.28.0",
     "langfuse==3.10.0",
     "nest_asyncio==1.6.0",
     "openinference-instrumentation==0.1.42",
